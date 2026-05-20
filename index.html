@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Red Fox Apparels | Artisanal Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f2f0f0",
+                        "background": "#fbf9f9",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-dim": "#dbdad9",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdea5",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#959490",
+                        "on-primary-container": "#959494",
+                        "primary-fixed-dim": "#c8c6c6",
+                        "inverse-surface": "#303031",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "on-secondary-container": "#785a1a",
+                        "tertiary-fixed-dim": "#c8c6c2",
+                        "surface-container": "#efeded",
+                        "on-tertiary-fixed": "#1b1c19",
+                        "tertiary-container": "#2d2d2a",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-variant": "#e3e2e2",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e9e8e7",
+                        "secondary-container": "#fed488",
+                        "surface": "#fbf9f9",
+                        "tertiary": "#181916",
+                        "on-surface": "#1b1c1c",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#e4e2e1",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f5f3f3",
+                        "surface-bright": "#fbf9f9",
+                        "outline-variant": "#c4c7c7",
+                        "tertiary-fixed": "#e4e2dd",
+                        "primary": "#181919",
+                        "inverse-primary": "#c8c6c6",
+                        "on-primary-fixed": "#1b1c1c",
+                        "primary-container": "#2d2d2d",
+                        "outline": "#747878",
+                        "surface-container-highest": "#e3e2e2",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-secondary-fixed": "#261900",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#775a19",
+                        "on-surface-variant": "#444748",
+                        "surface-tint": "#5f5e5e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-tablet": "32px",
+                        "margin-desktop": "64px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(24, 25, 25, 0.4) 0%, rgba(24, 25, 25, 0.9) 100%);
+        }
+        .fade-in-up {
+            animation: fadeInUp 1.2s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-primary text-on-primary selection:bg-secondary selection:text-white overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full bg-transparent transition-all duration-500" id="main-header">
+<div class="flex items-center gap-4">
+<button class="text-on-primary hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-display-lg text-headline-sm uppercase tracking-widest text-on-primary">Red Fox Apparels</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md text-secondary tracking-widest uppercase" href="#">Collections</a>
+<a class="font-label-md text-label-md text-on-primary hover:text-secondary transition-colors duration-300 tracking-widest uppercase" href="#">Wholesale</a>
+</nav>
+<button class="text-on-primary hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-[10000ms] scale-110" data-alt="A cinematic, high-contrast close-up of a master artisan's weathered hands meticulously embroidering delicate white silk with intricate Chikankari patterns. The lighting is dramatic and moody, casting deep shadows while highlighting the texture of the fabric and the precision of the needlework. The color palette is dominated by deep charcoals and warm shadows, creating a luxury artisanal atmosphere." id="hero-bg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoUHapZDiKiDTLQBXAF9Lwx8-NzbpOk7PJxAPYroePbEY5_dawK2ThvK5VxNIC3MUqd-KMr5jZgUOLDtY6hFhm5BNDXUJVa89pcz9qkSgPJ12-qmHnnmkptSisHXClBn9ycXpIdSexoJMh09BLpnWomQzcFfjBnrMwnvLM_q6WPSeG1DYqOaLGEYTHap6MDF-lqQop7STFV3N3EqOxWUngIcK4fRtiLc9xcBpa5DcuCtsBvqoNS2P91BnrmxkFSTAWAOcCjjyMiys')">
+</div>
+<div class="absolute inset-0 hero-overlay"></div>
+<div class="relative z-10 text-center px-6 fade-in-up">
+<div class="inline-block border border-secondary px-6 py-2 mb-8 animate-pulse">
+<span class="font-label-md text-label-md text-secondary tracking-[0.3em] uppercase">Established 1984</span>
+</div>
+<h2 class="font-display-lg text-[64px] md:text-[96px] leading-tight mb-6 italic">The Art of Silence</h2>
+<p class="font-body-lg text-body-lg max-w-xl mx-auto text-on-primary/80 mb-12 font-light leading-relaxed">
+                    Where centuries of heritage meet the precision of modern luxury. Hand-crafted excellence for the global curator.
+                </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-secondary text-on-secondary px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-white hover:text-primary transition-all duration-300">
+                        Explore Collection
+                    </button>
+<button class="border border-white/30 text-white px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all duration-300">
+                        Wholesale Portal
+                    </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/50 animate-bounce">
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Scroll to Witness</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- Poetic Section 1: The Heritage -->
+<section class="py-24 md:py-48 bg-primary">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 items-center gap-16 md:gap-32">
+<div class="order-2 md:order-1">
+<div class="overflow-hidden">
+<img class="w-full h-[600px] object-cover hover:scale-105 transition-transform duration-[2000ms]" data-alt="A high-fashion, editorial photograph of a male model draped in a textured, charcoal-colored hand-embroidered garment. The setting is a minimalist, concrete-walled studio with soft, directional lighting that emphasizes the rich textures of the fabric. The mood is sophisticated and avant-garde, aligning with a luxury corporate-meets-artisanal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDqqpg8mrQf-3x5uNvSfA6CZ4VjT2H0X3WtJ0C9xVSwVBThNxA3ZtnkpD_2-JJlbf_zmB9bGBbDj5NCpwxRudni78_KyaTECNJ6VWd1XZ3wcmP0ICBzlFT6N6YMRFpSB-o3x3lKk50mYsmyflEAYTq59hVenLkQCWqRP-VLfp8UlfgtLRkLc6VPhWq-PTkrRnOwq68I0o7F5qrpn8KROg2MTzIMl0k51_CtqxVNCfkfX7BiqkXufJaoxrG5ZkfU3sBeOFLHlF0FBs"/>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase block">01 / The Origin</span>
+<h3 class="font-headline-lg text-headline-lg italic">A Thread Between Generations</h3>
+<p class="font-body-lg text-body-lg text-on-primary/70 leading-relaxed font-light">
+                        Every stitch is a testament to time. Our artisans in Lucknow spend months on a single piece, ensuring that the ancient craft of Chikankari remains preserved in its most authentic form.
+                    </p>
+<a class="inline-block text-secondary border-b border-secondary/30 pb-1 font-label-md text-label-md uppercase tracking-widest hover:border-secondary transition-all" href="#">Discover Our Story</a>
+</div>
+</div>
+</section>
+<!-- Bento Grid Gallery -->
+<section class="py-24 bg-surface-container-highest/5">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-auto md:h-[900px]">
+<div class="md:col-span-8 relative overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="A collection of luxury white linen shirts with delicate tone-on-tone embroidery, neatly folded on a dark wooden table in an exclusive boutique setting. The lighting is warm and inviting, highlighting the subtle sheen of the fabric. The overall composition is clean and organized, representing high-end retail excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClTdIbZy4S-kOP3jptOCB95-HvwbD8hHa5FfqFPlDbx6YFqk8x7VhHF0BMBdkvkFrm1zLvNqAFzQ74vZksZTxLAl9X4A6-V6WQRAhJrbNvLcvjeFXsa-zmbmihygPEf4a_qMfpIixElHZ5f7XVCVehr0AIs-gkEHRRRSNx_t7FP1uy-opRkZ71gdiz4RlS5dQLsQyJV5GZysx5frVqWKF5Ch66oa5mAQPH574i7gQ2QMldGZzhNc9jmFIIl3etq_OAolJDayi4BoM"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<span class="text-white font-label-md text-label-md border border-white/50 px-8 py-3 uppercase tracking-widest">Shop Curated</span>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-gutter">
+<div class="relative overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" data-alt="An extreme close-up of high-quality navy blue suiting fabric with a subtle pinstripe, showcasing the impeccable weave and luxury finish. The lighting is sharp and professional, typical of a corporate fashion editorial. The color palette is a sophisticated blend of deep blues and whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_LihlP_P7GddiVsitMGyC8n8Bu5AyzFn0WjOxQx-w11Pjvcvzt4KKs2XVVRcHDfBXkFBH6In1OhrWencE8GkFK_Mkc1XVLzY0WHqDjgmDrbo0A6piw9UKYTtJZy2vI-cNmsiRI9bCtmrHIm5hiG3AYtcP6wERXFiaqQStTuWEIXaMUTvx-aurrsUHtqCuUqyQYCbgYpQtkkSfv4TK3mA_84PN_bKEOGss3aXpIyBQgOWCsnduELU3yfJy7EIJ8AC1PeRCc0885kw"/>
+</div>
+<div class="bg-secondary p-12 flex flex-col justify-end">
+<h4 class="font-headline-sm text-headline-sm text-on-secondary italic mb-4">Volume Excellence</h4>
+<p class="font-body-sm text-body-sm text-on-secondary/80 mb-8">Bespoke manufacturing pipelines for global retail partners.</p>
+<button class="text-on-secondary border-b border-on-secondary w-fit font-label-md text-label-md uppercase tracking-widest">Wholesale Inquiries</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Split: Modern Professional -->
+<section class="py-24 md:py-48 bg-primary">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row items-center gap-16 md:gap-32">
+<div class="w-full md:w-1/2 space-y-8">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase block">02 / The Future</span>
+<h3 class="font-headline-lg text-headline-lg italic">Redefining Corporate Elegance</h3>
+<p class="font-body-lg text-body-lg text-on-primary/70 leading-relaxed font-light">
+                        Luxury is not loud. It is the subtle weight of organic cotton, the precise alignment of a cuff, and the whisper of artisanal detail on a sharp silhouette.
+                    </p>
+<div class="flex gap-12 pt-8 border-t border-white/10">
+<div>
+<span class="block font-headline-md text-headline-md text-secondary">24/7</span>
+<span class="font-label-sm text-label-sm uppercase text-on-primary/50">Global Support</span>
+</div>
+<div>
+<span class="block font-headline-md text-headline-md text-secondary">100%</span>
+<span class="font-label-sm text-label-sm uppercase text-on-primary/50">Sustainable Silk</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A portrait of a confident fashion designer in a minimalist, light-filled studio, surrounded by sketches and premium fabric swatches. The aesthetic is clean, professional, and luxury-focused, with a palette of whites, creams, and subtle gold accents. The mood is one of creative authority and modern enterprise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS7biCeA8KYXvT5Dk9Y8hQTLOyAKd4fHZ4X0pjdU9Mcbx7nLgRXyWJa_3sV3LGGVEHvcG7FJ1cpU2qpaYvLLHw_N0McNQFEitL0wsl2OBDv4Q_Dk_bcRVx8qzFXjwWigmRSr37Xh4OcaTKxUpHkQFMY6CPLmWhThPfPqJrrolGmlPgCGLp4trmy2kuyeuVBFNdekAAT8lhW3qV8fUmRUS1zQjJOgRNNiqy_Xrd5h_75eCao_a0XaLpS2p57k2a-y6rV4Cu0AtmuZs"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-white p-8 hidden md:block">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em]">Crafted for Power</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Horizontal Scroll Section (Simulation) -->
+<section class="py-24 bg-surface-container-lowest text-primary overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop mb-16 flex justify-between items-end">
+<div>
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase block mb-2">03 / The Selection</span>
+<h3 class="font-headline-lg text-headline-lg text-primary italic">Signature Pieces</h3>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-primary/20 flex items-center justify-center hover:border-primary transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 border border-primary/20 flex items-center justify-center hover:border-primary transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="flex gap-gutter px-margin-mobile md:px-margin-desktop overflow-x-auto no-scrollbar pb-12">
+<!-- Product Card 1 -->
+<div class="min-w-[320px] md:min-w-[450px] group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-background mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-end lifestyle shot of a bespoke, cream-colored artisan tunic with intricate white-on-white embroidery. The garment is displayed on a minimalist mannequin against a soft, sun-drenched backdrop. The lighting is airy and elegant, emphasizing the premium quality of the craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBscNAKyL8zYOX9GbAeDwOjLgO31Co4rFwqB09uYGXNyDztzvbpjz4-vfY8sj_kR6BY4xz_hGdPdFhcp7TgfsFSm4wuB72XQ9FVfdRt8rc_wo1z8KvVToczUONm3GxGFWyKyy3ZywHenBfXGHFs5v50ofxdfweWJ0W2kUisHRPxE__7JgqxEUAQa7OqlXskmss6wAXoWl8FbinJ9psMioUMptnLXAHGX4BjL1DPt27k4xd8UllsvgA-Wtr0RUgOa9mb8_8Rew4UE-A"/>
+<div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 font-label-sm text-label-sm uppercase tracking-tighter">Limited</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="font-headline-sm text-headline-sm text-primary leading-none mb-2">White-on-White Silk Tunic</h5>
+<span class="font-label-md text-label-md text-primary/40 uppercase tracking-widest">Hand-Embroidered</span>
+</div>
+<span class="font-body-lg text-body-lg text-secondary">$1,250</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[320px] md:min-w-[450px] group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-background mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A luxury charcoal-toned linen shirt featuring subtle geometric Chikankari patterns on the collar and cuffs. The garment is flat-laid on a textured stone surface, with dramatic shadows creating a sense of depth and exclusivity. The palette is muted and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHQWeEBODRnfxcxymy-RLJOOFqdvzyXpe1ldyvHmojWAphSsDs_niRXWfR55xdF-mHkjAs3RMQNF3vWaWCQcMl0K1W9MZnYlXm3DpUqtbaUgDqlezF4SdfrXiwoQ_wlZG1S4B3Ou97usyjJlC2qfgyBvlM58hk6Ak7a9vybasBCelXnvifTEK6EwKvcqA3hN0dc070c1dvxTqS23WL9NCNifgm918SgKb3Pb6lLDE0g5MLzpuPJYO5ENhZTVr_erQ1qp_u-22QPlQ"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="font-headline-sm text-headline-sm text-primary leading-none mb-2">The Midnight Linen</h5>
+<span class="font-label-md text-label-md text-primary/40 uppercase tracking-widest">Artisanal Cut</span>
+</div>
+<span class="font-body-lg text-body-lg text-secondary">$890</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[320px] md:min-w-[450px] group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-background mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A close-up of a premium leather and fabric blend jacket, showcasing the interplay of textures. The design is modern yet rooted in heritage, with hidden hand-stitched details. The environment is a professional, high-fashion atelier with neutral tones and clean lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-ObWa15w7fr-8h-Rz0O2WHQrlnu6_4XPBTxaWiz7Qb0qR_B1wf4DDnfnFkKhyIn2D_KlAvNolwRNnn_OXsICGMJj4g4wFQee-dwPZouiN0LFrOA941tRkoXK1cNLmoes_Z5KBuQXabCTeBSkQqF4Dv9V6xSSG0PO7jfzFN1MFG_VpzBdxwOYE475cRUEUdO5lheN4h-0nzDIefLR69yKqhMwlnOy4p34UGVtI-Pk-kVsPDHyg6UTlqC3Zu7IEHDxht-6cdFZKm7I"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="font-headline-sm text-headline-sm text-primary leading-none mb-2">Heritage Overcoat</h5>
+<span class="font-label-md text-label-md text-primary/40 uppercase tracking-widest">Winter Capsule</span>
+</div>
+<span class="font-body-lg text-body-lg text-secondary">$2,400</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter CTA -->
+<section class="py-48 bg-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-secondary/40 via-transparent to-transparent"></div>
+</div>
+<div class="max-w-[800px] mx-auto px-margin-mobile text-center relative z-10">
+<h2 class="font-display-lg text-headline-lg md:text-[64px] italic mb-8">Join the Inner Circle</h2>
+<p class="font-body-lg text-body-lg text-on-primary/60 mb-12">Receive exclusive access to new collections and artisanal narratives.</p>
+<form class="flex flex-col md:flex-row gap-4 items-stretch">
+<input class="flex-grow bg-transparent border-b border-white/30 text-white font-label-md text-label-md py-4 focus:border-secondary transition-all outline-none" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="bg-secondary text-on-secondary px-12 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-white hover:text-primary transition-all">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low text-on-surface border-t border-outline-variant w-full">
+<div class="flex flex-col md:flex-row justify-between items-start gap-8 px-margin-mobile md:px-margin-desktop py-12 w-full">
+<div class="max-w-xs">
+<h4 class="font-display-lg text-headline-sm text-primary mb-4 uppercase tracking-widest">Red Fox Apparels</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Redefining luxury through the lens of heritage and precision.</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest block">Explore</span>
+<ul class="space-y-2">
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Our Story</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Artisans</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest block">Business</span>
+<ul class="space-y-2">
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Wholesale Terms</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Shipping Policy</a></li>
+<li><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Red Fox Apparels. Artisanal Excellence.</span>
+<div class="flex gap-8">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center h-16 pb-safe px-4 bg-surface border-t border-outline-variant shadow-lg text-primary">
+<div class="flex flex-col items-center text-secondary font-semibold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">request_quote</span>
+<span class="font-label-sm text-label-sm">Bulk</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">person_outline</span>
+<span class="font-label-sm text-label-sm">Account</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite_border</span>
+<span class="font-label-sm text-label-sm">Saved</span>
+</div>
+</nav>
+<script>
+        // Header scroll behavior
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-primary/95', 'backdrop-blur-md', 'shadow-xl');
+                header.classList.remove('bg-transparent');
+            } else {
+                header.classList.remove('bg-primary/95', 'backdrop-blur-md', 'shadow-xl');
+                header.classList.add('bg-transparent');
+            }
+        });
+
+        // Background parallax micro-interaction
+        window.addEventListener('scroll', () => {
+            const bg = document.getElementById('hero-bg');
+            let offset = window.pageYOffset;
+            bg.style.transform = `translateY(${offset * 0.4}px) scale(1.1)`;
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+    </script>
+</body></html>
